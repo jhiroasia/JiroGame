@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Game Fun</title>
+</head>
+<body>
+    <h1> Write Code</h1>
+        <div id="menu">
+    <h2>Choose a Mode</h2>
+
+    <button id="level1-btn">
+        🧪 Level 1 — Typing Practice (Prototype)
+    </button>
+
+    <button id="level2-btn">
+        🧠 Level 2 — Build a Page
+    </button>
+    </div>
+
+    <!-- LEVEL 1 -->
+    <div id = "game" style = "display: none">
+        <p>Type This</p>
+        <div id = "word display">
+            <span id = "word">&lt;p&gt;</span>
+        </div>
+
+        <input type = "text"
+        id = "input"
+        placeholder="Type here . . ."
+        autocomplete= "off">
+
+        <div id = "info">
+            <p> Time : <span id = "time">5</span></p>
+            <p> Score : <span id = "score"></span> </p>
+            <button id="restart-btn" style="display: none;">
+            🔁 Restart Game
+            </button>
+            <button id="menu-btn" style="display: none;">
+            ⬅️ Return to Menu
+            </button>
+
+        </div>
+    </div>
+            <!-- LEVEL 2 -->
+             <div id="level2" style="display: none;">
+                <h2>🧠 Level 2 — Build a Page</h2>
+
+                <p>This mode will guide you through building real HTML.</p>
+
+                <div id="level2-instructions">
+                    Type the code shown below:
+                </div>
+
+                <div id="level2-code">
+                    &lt;!-- Code will appear here --&gt;
+                </div>
+
+                <input
+                    type="text"
+                    id="level2-input"
+                    placeholder="Type the code here..."
+                    autocomplete="off"
+                >
+                <br><br>
+
+                <button id="level2-back-btn">
+                    ⬅️ Back to Menu
+                </button>
+                <button id="level2-checkpoint-btn">
+                    📌 Checkpoint
+                </button>
+                <pre id="level2-output"></pre>
+                <iframe id="level2-preview" style="width: 100%; height: 200px; border: 1px solid #ccc;"></iframe>
+
+
+            </div>
+
+    <script src="script.js"></script>
+</body>
+</body>
+</html>
